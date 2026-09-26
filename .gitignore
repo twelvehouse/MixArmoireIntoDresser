@@ -1,0 +1,26 @@
+# Reference and local-only files
+.claude/
+.serena/
+CLAUDE.md
+docs/
+.local/
+
+# .NET / C#
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.lscache
+.vs/
+.idea/
+*.DotSettings.user
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+*.stackdump
